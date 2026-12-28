@@ -1,0 +1,57 @@
+{
+  "title": "HK Government Tender & Procurement Monitor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "languages": {
+      "title": "Languages",
+      "type": "array",
+      "description": "Languages to fetch from DATA.GOV.HK ('en' for English, 'tc' for Traditional Chinese).",
+      "editor": "stringList",
+      "default": ["en", "tc"],
+      "prefill": ["en", "tc"]
+    },
+    "includeRss": {
+      "title": "Include DATA.GOV.HK RSS Feeds",
+      "type": "boolean",
+      "description": "Include live EN and TC RSS feeds from DATA.GOV.HK.",
+      "default": true
+    },
+    "includeCkan": {
+      "title": "Include CKAN Tender & GLD APIs",
+      "type": "boolean",
+      "description": "Include Government Logistics Department (hk-gld), tender, and procurement CKAN package searches.",
+      "default": true
+    },
+    "procurementOnly": {
+      "title": "Procurement & Tender Relevant Only",
+      "type": "boolean",
+      "description": "Filter out general open-data RSS updates that do not match tender/procurement/contract/GLD keywords.",
+      "default": true
+    },
+    "keywordFilter": {
+      "title": "Optional Keyword Filter",
+      "type": "string",
+      "description": "Case-insensitive substring filter applied to title, description, and organization.",
+      "editor": "textfield",
+      "default": ""
+    },
+    "maxRecords": {
+      "title": "Maximum Records to Output",
+      "type": "integer",
+      "description": "Cap the number of normalized records pushed to the dataset and charged via Pay-Per-Event.",
+      "minimum": 1,
+      "maximum": 500,
+      "default": 50,
+      "prefill": 25
+    },
+    "timeoutMs": {
+      "title": "Per-Source Timeout (ms)",
+      "type": "integer",
+      "description": "HTTP timeout in milliseconds for each DATA.GOV.HK endpoint.",
+      "minimum": 3000,
+      "maximum": 60000,
+      "default": 18000
+    }
+  }
+}
