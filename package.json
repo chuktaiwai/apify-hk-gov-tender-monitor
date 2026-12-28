@@ -1,0 +1,19 @@
+{
+  "name": "apify-hk-gov-tender-monitor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Apify Store Pay-Per-Event (PPE) Actor for Hong Kong SAR Government Tenders & Procurement Monitoring via DATA.GOV.HK (EN + TC RSS & CKAN APIs).",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test:smoke": "node src/main.js --smoke"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT",
+  "homepage": "https://vps.chuktaiwai.com/hk-tenders/"
+}
