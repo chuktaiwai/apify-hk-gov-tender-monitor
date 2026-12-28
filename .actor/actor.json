@@ -1,0 +1,39 @@
+{
+  "actorSpecification": 1,
+  "name": "apify-hk-gov-tender-monitor",
+  "title": "Hong Kong Government Tender & Procurement Monitor (DATA.GOV.HK)",
+  "description": "Fetches and normalizes live Hong Kong SAR Government tenders, GLD procurement notices, contracts, and open-data updates from DATA.GOV.HK (EN & Traditional Chinese RSS + CKAN APIs) with SHA-256 change hashes. Pay-Per-Event ($0.002 per tender record).",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "Hong Kong Government Tender & Procurement Records",
+      "views": {
+        "overview": {
+          "title": "Tender & Procurement Summary",
+          "transformation": {
+            "fields": [
+              "id",
+              "lang",
+              "category",
+              "procurement_relevant",
+              "title",
+              "organization",
+              "modified_at",
+              "url",
+              "sha256"
+            ]
+          },
+          "display": {
+            "component": "table"
+          }
+        }
+      }
+    }
+  }
+}
