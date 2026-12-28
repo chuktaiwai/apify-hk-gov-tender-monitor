@@ -1,0 +1,7 @@
+{
+  "tender-record": {
+    "eventTitle": "Tender Record Extracted",
+    "eventDescription": "Charged once per normalized Hong Kong government tender or procurement record pushed to the dataset from DATA.GOV.HK.",
+    "eventPriceUsd": 0.002
+  }
+}
